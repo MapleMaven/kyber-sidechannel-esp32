@@ -1,0 +1,22 @@
+# Build artifacts
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+
+# IDE files
+.vscode/
+*.code-workspace
+.DS_Store
+
+# Timing data files
+*.txt
+timings_*.txt
+
+# Arduino build directories
+build/
+.build/
+
+# System files
+Thumbs.db
